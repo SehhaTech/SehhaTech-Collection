@@ -1,0 +1,294 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SehhaTech//Social Plan//AR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:st26-18-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261217T110000Z
+DTEND:20261217T111500Z
+SUMMARY:صحة تك · إنستجرام · أكتر حجز بيجيلك 
+ منين؟
+DESCRIPTION:Polls/18-Booking.jpg\nسجّل النتيجة قبل فيدي
+ و «الخط مشغول؟» بكرة.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-14-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261218T163000Z
+DTEND:20261218T164500Z
+SUMMARY:صحة تك · تيك توك · الخط مشغول؟
+DESCRIPTION:Films/14-Booking.mp4\nاكتب نتيجة التصويت في
+  أول تعليق لو فيه مشاركات، وسمّيها نتيج
+ ة متابعينا.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-14-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261218T170000Z
+DTEND:20261218T171500Z
+SUMMARY:صحة تك · إنستجرام · الخط مشغول؟
+DESCRIPTION:Films/14-Booking.mp4\nاكتب نتيجة التصويت في
+  أول تعليق لو فيه مشاركات، وسمّيها نتيج
+ ة متابعينا.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-2-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261219T163000Z
+DTEND:20261219T164500Z
+SUMMARY:صحة تك · تيك توك · وصلت للفرع التاني
+ ؟
+DESCRIPTION:Films/02-Branches.mp4\nخلّي المشاهد يتابع ح
+ ركة العلبة لحد تأكيد الاستلام. راقب رسا
+ ئل «فروع».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-2-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T171500Z
+SUMMARY:صحة تك · إنستجرام · وصلت للفرع التان
+ ي؟
+DESCRIPTION:Films/02-Branches.mp4\nخلّي المشاهد يتابع ح
+ ركة العلبة لحد تأكيد الاستلام. راقب رسا
+ ئل «فروع».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-17-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261221T110000Z
+DTEND:20261221T111500Z
+SUMMARY:صحة تك · إنستجرام · بتعملوا الجرد إم
+ تى؟
+DESCRIPTION:Polls/17-Count.jpg\nاحتفظ بعدد الأصوات. يو
+ م ٢٣ جرّب فيديو الجرد كلعبة عدّ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-13-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261223T163000Z
+DTEND:20261223T164500Z
+SUMMARY:صحة تك · تيك توك · ناقص كام علبة؟
+DESCRIPTION:Films/13-Count.mp4\nسيب الإجابة للفيديو. ف
+ ي أول تعليق اسأل «إيه أول حركة بتراجعها 
+ لو لقيت فرق؟».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-13-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261223T170000Z
+DTEND:20261223T171500Z
+SUMMARY:صحة تك · إنستجرام · ناقص كام علبة؟
+DESCRIPTION:Films/13-Count.mp4\nسيب الإجابة للفيديو. ف
+ ي أول تعليق اسأل «إيه أول حركة بتراجعها 
+ لو لقيت فرق؟».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-1-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261224T163000Z
+DTEND:20261224T164500Z
+SUMMARY:صحة تك · تيك توك · فاكر يا دكتور آخر 
+ مرة؟
+DESCRIPTION:Films/01-Follow-Up.mp4\nخلي أول تعليق «بتبدأ
+  المتابعة بمراجعة إيه؟ من غير أي بيانات 
+ مرضى».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-1-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261224T170000Z
+DTEND:20261224T171500Z
+SUMMARY:صحة تك · إنستجرام · فاكر يا دكتور آخ
+ ر مرة؟
+DESCRIPTION:Films/01-Follow-Up.mp4\nخلي أول تعليق «بتبدأ
+  المتابعة بمراجعة إيه؟ من غير أي بيانات 
+ مرضى».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-12-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261226T110000Z
+DTEND:20261226T111500Z
+SUMMARY:صحة تك · إنستجرام · لحظة الوصول
+DESCRIPTION:Posters/04-Queue.jpg\nاكتب في المساحة الفاض
+ ية «للتفاصيل ردّ بكلمة دور».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-19-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261229T110000Z
+DTEND:20261229T111500Z
+SUMMARY:صحة تك · إنستجرام · بتسجّل الصلاحية 
+ فين؟
+DESCRIPTION:Polls/19-Batches.jpg\nسجّل النتيجة وجهّز تح
+ دي التاريخين في فيديو يوم ٣١.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-15-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20261231T113000Z
+DTEND:20261231T114500Z
+SUMMARY:صحة تك · تيك توك · أنهي تشغيلة تنتهي 
+ الأول؟
+DESCRIPTION:Films/15-Batches.mp4\nاسأل في أول تعليق «لح
+ قت تجاوب قبل ما الإطار الأخضر يظهر؟».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-20-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270102T110000Z
+DTEND:20270102T111500Z
+SUMMARY:صحة تك · إنستجرام · مين بيرتّب الموا
+ عيد؟
+DESCRIPTION:Polls/20-Roles.jpg\nراجع النتيجة قبل فيديو
+  صلاحيات الفريق يوم ٤ يناير.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-16-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270104T163000Z
+DTEND:20270104T164500Z
+SUMMARY:صحة تك · تيك توك · مين يشوف إيه؟
+DESCRIPTION:Films/16-Roles.mp4\nاطلب أمثلة عن أدوار ال
+ فريق من غير أسماء أو صور أو سجلات.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-16-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270104T170000Z
+DTEND:20270104T171500Z
+SUMMARY:صحة تك · إنستجرام · مين يشوف إيه؟
+DESCRIPTION:Films/16-Roles.mp4\nاطلب أمثلة عن أدوار ال
+ فريق من غير أسماء أو صور أو سجلات.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-3-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270106T160000Z
+DTEND:20270106T161500Z
+SUMMARY:صحة تك · إنستجرام · مسحة باركود
+DESCRIPTION:Stories/03-Counter.mp4\nسيب آخر لقطة ظاهرة ع
+ شان الناس تلحق تقرأ كلمة «صيدلية».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-3-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270106T160000Z
+DTEND:20270106T161500Z
+SUMMARY:صحة تك · فيسبوك · مسحة باركود
+DESCRIPTION:Stories/03-Counter.mp4\nسيب آخر لقطة ظاهرة ع
+ شان الناس تلحق تقرأ كلمة «صيدلية».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-8-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T164500Z
+SUMMARY:صحة تك · إنستجرام · توقيع صحة تك
+DESCRIPTION:Films/08-Signature.mp4\nخلّي الهدف متابعة ال
+ صفحة. راقب زيارات البروفايل والمتابعات.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-8-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T164500Z
+SUMMARY:صحة تك · فيسبوك · توقيع صحة تك
+DESCRIPTION:Films/08-Signature.mp4\nخلّي الهدف متابعة ال
+ صفحة. راقب زيارات البروفايل والمتابعات.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-7-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T161500Z
+SUMMARY:صحة تك · إنستجرام · الشحنة فين؟
+DESCRIPTION:Stories/07-Transit.mp4\nخلي الرد على الستوري
+  مفتوح لاستفسارات «فروع».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-7-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T161500Z
+SUMMARY:صحة تك · فيسبوك · الشحنة فين؟
+DESCRIPTION:Stories/07-Transit.mp4\nخلي الرد على الستوري
+  مفتوح لاستفسارات «فروع».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-9-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270109T110000Z
+DTEND:20270109T111500Z
+SUMMARY:صحة تك · إنستجرام · ملف المتابعة
+DESCRIPTION:Posters/01-Follow-Up.jpg\nضيف «إيه أول حاجة ب
+ تراجعها؟» من غير طلب بيانات أو ملفات.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-6-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270111T160000Z
+DTEND:20270111T161500Z
+SUMMARY:صحة تك · إنستجرام · ملف واحد
+DESCRIPTION:Stories/06-File.mp4\nشجّع المهتم يرد بكلمة 
+ «عيادة» وسيب عنوان الفيديو واضح.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-6-1@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270111T160000Z
+DTEND:20270111T161500Z
+SUMMARY:صحة تك · فيسبوك · ملف واحد
+DESCRIPTION:Stories/06-File.mp4\nشجّع المهتم يرد بكلمة 
+ «عيادة» وسيب عنوان الفيديو واضح.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-11-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270112T110000Z
+DTEND:20270112T111500Z
+SUMMARY:صحة تك · إنستجرام · على الكاونتر
+DESCRIPTION:Posters/03-Counter.jpg\nضيف «بتستخدم البارك
+ ود؟» في ملصق تصويت باختيارات «أيوه» و«ل
+ سه».
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:st26-10-0@sehhatech.com
+DTSTAMP:20261216T093000Z
+DTSTART:20270114T160000Z
+DTEND:20270114T161500Z
+SUMMARY:صحة تك · إنستجرام · من فرع لفرع
+DESCRIPTION:Posters/02-Branches.jpg\nضيف «مين بيأكّد الا
+ ستلام عندكم؟» في ملصق أسئلة من غير طلب أ
+ سماء أشخاص.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
